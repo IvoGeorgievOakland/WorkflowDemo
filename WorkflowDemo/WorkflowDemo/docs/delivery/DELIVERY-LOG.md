@@ -16,4 +16,5 @@ Append an entry at setup, on checkpoint outcomes, and on handoff. Include actual
 - **Changes** — Relevant files or shared commit.
 - **Verification** — Commands and exit status, test counts, or browser steps and observed results.
 - **Plan changes** — Matching IDs in [Plan changes](PLAN-CHANGES.md), when applicable.
-- **Handoff** — Next action, dependencies or blocker, and next available slot.
+- **Handoff** — Exact next implementation or verification step, saved partial edits, dependencies or blocker, and next available slot.
+- **Recovery** — When applicable, record the prior slot and run ID, how it ended, any abandoned claim or workspace process checked, and the saved checkpoint used to resume. A later chat can record a missed or usage-limited slot from scheduler evidence.
